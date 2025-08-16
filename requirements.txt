@@ -1,0 +1,7 @@
+psycopg2-binary
+ffmpeg-python
+python-dotenv
+humanize
+pathlib
+requests
+psycopg2
